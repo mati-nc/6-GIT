@@ -38,3 +38,6 @@ git status en Terminal
 ## git diff
 
 prueba de diferencias
+
+## git status
+prueba de diferencias 2
