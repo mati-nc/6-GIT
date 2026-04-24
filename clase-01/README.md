@@ -26,3 +26,15 @@ de vuelta git init en Terminal para crearla en la rama principal (VSCode)
 ## 
 
 git status en Terminal 
+
+## git add
+
+## git commit
+
+## git log --oneline versión resumida de commits
+
+## git log versión larga de commits
+
+## git diff
+
+prueba de diferencias
